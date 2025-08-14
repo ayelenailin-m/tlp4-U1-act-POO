@@ -1,0 +1,106 @@
+Consigna (elige 1 dominio)
+Cada equipo elige un dominio y desarrolla un programa de línea de comandos:
+1. Gestor de Biblioteca
+o Clases: Publicacion → Libro, Revista; Autor; Biblioteca.
+o Reglas: prestar/devolver; stock; penalidad por mora (simple).
+2. Torneo Deportivo
+o Clases: Evento → Partido, Torneo; Equipo; ReglaDePuntaje (estrategias).
+o Reglas: registrar resultados; tabla de posiciones.
+3. Banco Simple
+o Clases: Cuenta → CuentaCorriente, CajaDeAhorro; Titular; Banco.
+o Reglas: depósito, extracción con límite/descubierto; transferencias.
+4. RPG (Juego de Rol) básico
+o Clases: Personaje → Guerrero, Mago; Inventario; Item.
+o Reglas: ataque/defensa polimórficos; equipar ítems; daño calculado.
+
+Si quieren otro dominio, pueden proponerlo (aprobación del profe).
+
+Guía paso a paso
+1. Modelado (papel)
+o Identificar entidades, atributos y relaciones.
+o Elegir clase base y subclases (dónde habrá polimorfismo).
+o Decidir qué se encapsula con # (saldos, stock, daño, etc.).
+2. Clases de dominio
+o Implementar clase base (ej.: Publicacion, Cuenta, Personaje).
+o Añadir subclases con override (ej.: Libro/Revista,
+CajaDeAhorro/CuentaCorriente, Mago/Guerrero).
+o Implementar métodos polimórficos (ej.: calcularMulta(), costoOperacion(),
+atacar()).
+3. Servicio de orquestación
+o Clase que mantenga colección interna (Map o Array) y reglas de negocio.
+o Operaciones: alta/baja/modificación, y casos de uso del dominio (prestar, jugar
+un turno, transferir, etc.).
+
+4. CLI
+o Desarrollo sin interfaz gráfica, visualización a través de terminal.
+o Comandos o menú textual para invocar al servicio.
+o Validar entrada (números, strings no vacíos) y manejar errores.
+5. Pruebas manuales
+o Crear datos de ejemplo y ejecutar 3–5 flujos reproducibles (documentarlos en
+README).
+6. README
+o Diagrama de clases simple (ASCII o imagen), decisiones de diseño, cómo
+correr el programa.
+
+Reglas de código
+• Nombres descriptivos (no usar v ni abreviaturas crípticas).
+• Módulos ES ("type": "module" en package.json).
+• Nada de console.log en setters para “probar”; usen pruebas/CLI.
+• Mantener SRP: clases del dominio no deben leer del teclado ni escribir archivos.
+Entregables
+1. Repositorio con código y README.md.
+2. Demostración en vivo (5–7 min): ejecutar 2 casos end-to-end.
+3. Explicación técnica (3–5 min): decisiones de diseño y cómo aplicaron POO.
+Consigna (elige 1 dominio)
+Cada equipo elige un dominio y desarrolla un programa de línea de comandos:
+1. Gestor de Biblioteca
+o Clases: Publicacion → Libro, Revista; Autor; Biblioteca.
+o Reglas: prestar/devolver; stock; penalidad por mora (simple).
+2. Torneo Deportivo
+o Clases: Evento → Partido, Torneo; Equipo; ReglaDePuntaje (estrategias).
+o Reglas: registrar resultados; tabla de posiciones.
+3. Banco Simple
+o Clases: Cuenta → CuentaCorriente, CajaDeAhorro; Titular; Banco.
+o Reglas: depósito, extracción con límite/descubierto; transferencias.
+4. RPG (Juego de Rol) básico
+o Clases: Personaje → Guerrero, Mago; Inventario; Item.
+o Reglas: ataque/defensa polimórficos; equipar ítems; daño calculado.
+
+Si quieren otro dominio, pueden proponerlo (aprobación del profe).
+
+Guía paso a paso
+1. Modelado (papel)
+o Identificar entidades, atributos y relaciones.
+o Elegir clase base y subclases (dónde habrá polimorfismo).
+o Decidir qué se encapsula con # (saldos, stock, daño, etc.).
+2. Clases de dominio
+o Implementar clase base (ej.: Publicacion, Cuenta, Personaje).
+o Añadir subclases con override (ej.: Libro/Revista,
+CajaDeAhorro/CuentaCorriente, Mago/Guerrero).
+o Implementar métodos polimórficos (ej.: calcularMulta(), costoOperacion(),
+atacar()).
+3. Servicio de orquestación
+o Clase que mantenga colección interna (Map o Array) y reglas de negocio.
+o Operaciones: alta/baja/modificación, y casos de uso del dominio (prestar, jugar
+un turno, transferir, etc.).
+
+4. CLI
+o Desarrollo sin interfaz gráfica, visualización a través de terminal.
+o Comandos o menú textual para invocar al servicio.
+o Validar entrada (números, strings no vacíos) y manejar errores.
+5. Pruebas manuales
+o Crear datos de ejemplo y ejecutar 3–5 flujos reproducibles (documentarlos en
+README).
+6. README
+o Diagrama de clases simple (ASCII o imagen), decisiones de diseño, cómo
+correr el programa.
+
+Reglas de código
+• Nombres descriptivos (no usar v ni abreviaturas crípticas).
+• Módulos ES ("type": "module" en package.json).
+• Nada de console.log en setters para “probar”; usen pruebas/CLI.
+• Mantener SRP: clases del dominio no deben leer del teclado ni escribir archivos.
+Entregables
+1. Repositorio con código y README.md.
+2. Demostración en vivo (5–7 min): ejecutar 2 casos end-to-end.
+3. Explicación técnica (3–5 min): decisiones de diseño y cómo aplicaron POO.
